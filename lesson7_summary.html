@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>민나노 일본어 7과 정리</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap');
+
+:root {
+  --primary: #2d6a4f;
+  --primary-light: #52b788;
+  --accent: #f4a261;
+  --bg: #f8f9f4;
+  --card-bg: #ffffff;
+  --text: #1b1b1b;
+  --text-light: #555;
+  --border: #d8e8d8;
+  --tag-bg: #d8f3dc;
+  --tag-text: #1b4332;
+  --example-bg: #f0f7f0;
+  --note-bg: #fff8ee;
+  --note-border: #f4a261;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Noto Sans KR', 'Noto Sans JP', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+  padding: 24px 16px 60px;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 32px;
+  padding: 28px 20px;
+  background: var(--primary);
+  border-radius: 16px;
+  color: white;
+}
+.header .subtitle {
+  font-size: 13px;
+  opacity: 0.75;
+  letter-spacing: 0.08em;
+  margin-bottom: 6px;
+}
+.header h1 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+.header .jp-title {
+  font-size: 15px;
+  opacity: 0.85;
+  font-weight: 300;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 32px 0 16px;
+}
+.section-num {
+  background: var(--primary);
+  color: white;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+.section-title h2 {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 14px;
+}
+
+.pattern-num {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--primary-light);
+  margin-bottom: 6px;
+  letter-spacing: 0.05em;
+}
+.pattern {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 4px;
+  font-family: 'Noto Sans JP', sans-serif;
+}
+.pattern-ko {
+  font-size: 13px;
+  color: var(--text-light);
+  margin-bottom: 14px;
+}
+
+.example {
+  background: var(--example-bg);
+  border-radius: 8px;
+  padding: 12px 14px;
+  margin-bottom: 8px;
+}
+.example .jp {
+  font-family: 'Noto Sans JP', sans-serif;
+  font-size: 15px;
+  color: var(--text);
+  margin-bottom: 2px;
+}
+.example .ko {
+  font-size: 13px;
+  color: var(--text-light);
+}
+.example .reply {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px dashed var(--border);
+}
+
+.note {
+  background: var(--note-bg);
+  border-left: 3px solid var(--note-border);
+  border-radius: 0 8px 8px 0;
+  padding: 10px 14px;
+  margin-top: 10px;
+  font-size: 13px;
+  color: var(--text-light);
+}
+.note strong { color: var(--text); }
+
+.table-wrap { overflow-x: auto; margin-top: 4px; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+th {
+  background: var(--primary);
+  color: white;
+  padding: 10px 12px;
+  text-align: center;
+  font-weight: 500;
+}
+td {
+  padding: 10px 12px;
+  text-align: center;
+  border-bottom: 1px solid var(--border);
+  font-family: 'Noto Sans JP', sans-serif;
+}
+tr:last-child td { border-bottom: none; }
+tr:nth-child(even) td { background: var(--example-bg); }
+.row-label {
+  font-family: 'Noto Sans KR', sans-serif;
+  font-size: 13px;
+  color: var(--text-light);
+  text-align: left;
+  font-weight: 500;
+}
+
+.tag-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+.tag {
+  background: var(--tag-bg);
+  color: var(--tag-text);
+  border-radius: 20px;
+  padding: 4px 14px;
+  font-family: 'Noto Sans JP', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.particle-table td:first-child {
+  font-family: 'Noto Sans JP', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--primary);
+  text-align: center;
+  width: 48px;
+}
+
+.footer {
+  text-align: center;
+  font-size: 12px;
+  color: #aaa;
+  margin-top: 40px;
+}
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="subtitle">みんなの日本語 初級Ⅰ · 第7課</div>
+  <h1>いらっしゃい — 문형 &amp; 표현 정리</h1>
+</div>
+
+<div class="section-title">
+  <div class="section-num">1</div>
+  <h2>문형 1 — 명사(도구·수단)で 동사</h2>
+</div>
+<div class="card">
+  <div class="pattern-num">문형 1</div>
+  <div class="pattern">名詞(도구・수단)で 動詞</div>
+  <div class="pattern-ko">~로/으로 ~합니다 — 수단·방법 표시</div>
+
+  <div class="example">
+    <div class="jp">はしで 食べます。</div>
+    <div class="ko">젓가락으로 먹습니다.</div>
+  </div>
+  <div class="example">
+    <div class="jp">日本語で レポートを 書きます。</div>
+    <div class="ko">일본어로 리포트를 씁니다.</div>
+  </div>
+  <div class="example">
+    <div class="jp">テレビで 日本語を 勉強しましたか。</div>
+    <div class="ko">텔레비전으로 일본어를 공부했습니까?</div>
+    <div class="reply">
+      <div class="jp">……いいえ、ラジオで 勉強しました。</div>
+      <div class="ko">아니요, 라디오로 공부했습니다.</div>
+    </div>
+  </div>
+
+  <div class="note">
+    ※ 「で」는 수단·방법을 나타내는 조사입니다. 도구(はし)뿐 아니라 언어(日本語)에도 씁니다.<br>※ 「で」는 5과(교통수단), 6과(동작의 장소)에서도 나왔습니다. 용법 구분은 조사 정리를 참조하세요.
+  </div>
+</div>
+
+<div class="section-title">
+  <div class="section-num">2</div>
+  <h2>문형 2 — 「단어/문장」は 〜語で 何ですか</h2>
+</div>
+<div class="card">
+  <div class="pattern-num">문형 2</div>
+  <div class="pattern">「単語／文」は 〜語で 何ですか</div>
+  <div class="pattern-ko">「~」는 ~어로 무엇입니까? — 단어·문장의 다른 언어 표현을 묻는다</div>
+
+  <div class="example">
+    <div class="jp">「ありがとう」は 英語で 何ですか。</div>
+    <div class="ko">「ありがとう」는 영어로 무엇입니까?</div>
+    <div class="reply">
+      <div class="jp">……「Thank you」です。</div>
+      <div class="ko">「Thank you」입니다.</div>
+    </div>
+  </div>
+  <div class="example">
+    <div class="jp">「Thank you」は 日本語で 何ですか。</div>
+    <div class="ko">「Thank you」는 일본어로 무엇입니까?</div>
+    <div class="reply">
+      <div class="jp">……「ありがとう」です。</div>
+      <div class="ko">「ありがとう」입니다.</div>
+    </div>
+  </div>
+  <div class="example">
+    <div class="jp">"Goodbye" は 日本語で 何ですか。</div>
+    <div class="ko">"Goodbye"는 일본어로 무엇입니까?</div>
+    <div class="reply">
+      <div class="jp">……「さようなら」です。</div>
+      <div class="ko">「さようなら」입니다.</div>
+    </div>
+  </div>
+
+  <div class="note">
+    ※ 「〜語」: 日本語・英語・中国語 등. 이 문형의 「何」는 「なん」으로 읽습니다(6과 참조).
+  </div>
+</div>
+
+<div class="section-title">
+  <div class="section-num">3</div>
+  <h2>문형 3 — 명사1(사람)に 명사2を あげます 등</h2>
+</div>
+<div class="card">
+  <div class="pattern-num">문형 3</div>
+  <div class="pattern">名詞1(人)に 名詞2を あげます</div>
+  <div class="pattern-ko">~에게 ~를 줍니다 — 물건·정보를 주는 동사와 상대 표시</div>
+
+  <div class="example">
+    <div class="jp">[わたしは] 木村さんに 花を あげました。</div>
+    <div class="ko">[저는] 기무라 씨에게 꽃을 주었습니다.</div>
+  </div>
+  <div class="example">
+    <div class="jp">[わたしは] イーさんに 本を 貸しました。</div>
+    <div class="ko">[저는] 이 선생님에게 책을 빌려 주었습니다.</div>
+  </div>
+  <div class="example">
+    <div class="jp">[わたしは] 山田さんに 英語を 教えます。</div>
+    <div class="ko">[저는] 야마다 씨에게 영어를 가르칩니다.</div>
+  </div>
+  <div class="example">
+    <div class="jp">だれに 年賀状を 書きますか。</div>
+    <div class="ko">누구에게 연하장을 씁니까?</div>
+    <div class="reply">
+      <div class="jp">……先生と 友達に 書きます。</div>
+      <div class="ko">선생님과 친구에게 씁니다.</div>
+    </div>
+  </div>
+
+  <div style="margin-top:14px;">
+    <div style="font-size:13px; font-weight:700; color:var(--primary); margin-bottom:8px;">주는 쪽 동사 세트</div>
+    <div class="tag-group">
+      <span class="tag">あげます</span>
+      <span class="tag">貸します</span>
+      <span class="tag">教えます</span>
+    </div>
+  </div>
+
+  <div class="note">
+    ※ あげます・貸します・教えます 등은 물건이나 정보를 주는 동사로, 받는 상대를 「に」로 표시합니다.
+  </div>
+</div>
+
+<div class="section-title">
+  <div class="section-num">4</div>
+  <h2>문형 4 — 명사1(사람)に 명사2を もらいます 등</h2>
+</div>
+<div class="card">
+  <div class="pattern-num">문형 4</div>
+  <div class="pattern">名詞1(人)に 名詞2を もらいます</div>
+  <div class="pattern-ko">~에게서 ~를 받습니다 — 물건·정보를 받는 동사와 상대 표시</div>
+
+  <div class="example">
+    <div class="jp">[わたしは] 山田さんに 花を もらいました。</div>
+    <div class="ko">[저는] 야마다 씨에게서 꽃을 받았습니다.</div>
+  </div>
+  <div class="example">
+    <div class="jp">[わたしは] カリナさんに CDを 借りました。</div>
+    <div class="ko">[저는] 카리나 씨에게서 CD를 빌렸습니다.</div>
+  </div>
+  <div class="example">
+    <div class="jp">[わたしは] ワンさんに 中国語を 習います。</div>
+    <div class="ko">[저는] 왕 선생님에게 중국어를 배웁니다.</div>
+  </div>
+  <div class="example">
+    <div class="jp">[わたしは] 山田さんから 花を もらいました。</div>
+    <div class="ko">[저는] 야마다 씨에게서 꽃을 받았습니다.</div>
+  </div>
+  <div class="example">
+    <div class="jp">銀行から お金を 借りました。</div>
+    <div class="ko">은행에서 돈을 빌렸습니다.</div>
+  </div>
+  <div class="example">
+    <div class="jp">それは 何ですか。</div>
+    <div class="ko">그것은 무엇입니까?</div>
+    <div class="reply">
+      <div class="jp">……手帳です。山田さんに もらいました。</div>
+      <div class="ko">수첩입니다. 야마다 씨에게 받았습니다.</div>
+    </div>
+  </div>
+
+  <div style="margin-top:14px;">
+    <div style="font-size:13px; font-weight:700; color:var(--primary); margin-bottom:8px;">주는 쪽 ⇄ 받는 쪽</div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>주는 쪽</th><th>받는 쪽</th></tr></thead>
+        <tbody>
+          <tr><td>あげます</td><td>もらいます</td></tr>
+          <tr><td>貸します</td><td>借ります</td></tr>
+          <tr><td>教えます</td><td>習います</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="note">
+    ※ 이 문형에서는 「に」 대신 「から」를 쓸 수도 있습니다.<br>※ 상대가 사람이 아니라 회사·학교·은행 같은 조직이면 「に」가 아니라 <strong>「から」</strong>를 씁니다.
+  </div>
+</div>
+
+<div class="section-title">
+  <div class="section-num">5</div>
+  <h2>문형 5 — もう 동사ました</h2>
+</div>
+<div class="card">
+  <div class="pattern-num">문형 5</div>
+  <div class="pattern">もう 動詞ました</div>
+  <div class="pattern-ko">벌써 ~했습니다 — 행위의 완료</div>
+
+  <div class="example">
+    <div class="jp">もう 荷物を 送りましたか。</div>
+    <div class="ko">벌써 짐을 보냈습니까?</div>
+    <div class="reply">
+      <div class="jp">……はい、[もう] 送りました。</div>
+      <div class="ko">네, [벌써] 보냈습니다.</div>
+    </div>
+  </div>
+  <div class="example">
+    <div class="jp">もう 新幹線の 切符を 買いましたか。</div>
+    <div class="ko">벌써 신칸센 표를 샀습니까?</div>
+    <div class="reply">
+      <div class="jp">……はい、もう 買いました。</div>
+      <div class="ko">네, 벌써 샀습니다.</div>
+    </div>
+  </div>
+  <div class="example">
+    <div class="jp">もう 昼ごはんを 食べましたか。</div>
+    <div class="ko">벌써 점심을 먹었습니까?</div>
+    <div class="reply">
+      <div class="jp">……いいえ、まだです。これから 食べます。</div>
+      <div class="ko">아니요, 아직입니다. 이제부터 먹겠습니다.</div>
+    </div>
+  </div>
+
+  <div class="note">
+    ※ 「もう 動詞ました」는 현시점에서 행위가 완료되었음을 나타냅니다.<br>※ 완료되지 않았을 때의 부정 대답은 「いいえ、まだです」입니다. 「いいえ、動詞ませんでした」는 과거에 하지 않았음을 뜻하므로 쓸 수 없습니다.<br>※ 「まだ 送って いません」은 3권 제6과 참조.
+  </div>
+</div>
+
+<div class="section-title">
+  <div class="section-num">6</div>
+  <h2>문형 6 — 조사의 생략</h2>
+</div>
+<div class="card">
+  <div class="pattern-num">문형 6</div>
+  <div class="pattern">助詞の 省略</div>
+  <div class="pattern-ko">회화에서는 문맥으로 뜻을 알 수 있을 때 조사를 생략하는 일이 많습니다</div>
+
+  <div class="example">
+    <div class="jp">このスプーン[は]、すてきですね。</div>
+    <div class="ko">이 숟가락[은] 멋있군요.</div>
+  </div>
+  <div class="example">
+    <div class="jp">コーヒー[を]、もう 一杯 いかがですか。</div>
+    <div class="ko">커피[를] 한 잔 더 어떻습니까? (제8과 참조)</div>
+  </div>
+</div>
+
+<div class="section-title">
+  <div class="section-num">7</div>
+  <h2>조사 정리 (助詞まとめ)</h2>
+</div>
+
+<div class="card particle-table">
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th style="width:56px;">조사</th>
+          <th>의미</th>
+          <th>예문</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>で</td><td>~에서 · 동작의 장소 (6과)</td><td style="text-align:left;">駅<strong>で</strong> 新聞を 買います。</td></tr>
+        <tr><td>で</td><td>~로/으로 · 교통수단 (5과)</td><td style="text-align:left;">電車<strong>で</strong> 行きます。</td></tr>
+        <tr><td>で</td><td>~로/으로 · 도구·수단·언어 (7과)</td><td style="text-align:left;">はし<strong>で</strong> 食べます。<br>日本語<strong>で</strong> 書きます。</td></tr>
+        <tr><td>に</td><td>~에게 · 주고받는 상대</td><td style="text-align:left;">木村さん<strong>に</strong> 花を あげます。</td></tr>
+        <tr><td>から</td><td>~에게서 · 받는 상대 (조직은 から)</td><td style="text-align:left;">銀行<strong>から</strong> お金を 借りました。</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="note" style="margin-top:12px;">
+    ※ 「で」는 ①장소, ②교통수단, ③도구·수단·언어의 세 용법이 있습니다.<br>
+    ※ 「を」(목적어)와 「で」(수단)를 구분합니다: テレビ<strong>で</strong> 日本語<strong>を</strong> 勉強しました。
+  </div>
+</div>
+
+<div class="footer">
+  みんなの日本語 初級Ⅰ · 第7課 いらっしゃい
+</div>
+
+</body>
+</html>
